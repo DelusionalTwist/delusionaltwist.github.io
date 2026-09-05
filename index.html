@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DelusionalTwist — Official</title>
+<meta name="description" content="Official website of DelusionalTwist — raw, unfiltered music created in the moment.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:#050505;color:#e9e6df;
+  font-family:Arial,Helvetica,sans-serif;line-height:1.7;overflow-x:hidden
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:20;opacity:.10;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+  mix-blend-mode:screen
+}
+.hero{
+  min-height:100vh;position:relative;display:flex;align-items:flex-end;
+  padding:0 7vw 9vh;overflow:hidden;
+  background:#050505 url("delusionaltwist-album-art.jpg") center center/cover no-repeat;
+}
+.hero:before{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(to top,rgba(0,0,0,.94) 0%,rgba(0,0,0,.36) 42%,rgba(0,0,0,.48) 100%),
+    linear-gradient(90deg,rgba(0,0,0,.72),transparent 70%);
+}
+.hero-content{position:relative;z-index:2;max-width:950px}
+.eyebrow{
+  color:#d0cbc3;letter-spacing:.38em;text-transform:uppercase;
+  font-size:.68rem;margin-bottom:22px
+}
+h1{
+  margin:0;font-size:clamp(4rem,11vw,9.5rem);line-height:.78;
+  letter-spacing:-.075em;font-weight:800;text-shadow:0 4px 35px #000
+}
+.tagline{
+  margin:34px 0 0;max-width:700px;color:#d8d3cc;
+  font-size:clamp(1rem,2vw,1.3rem);line-height:1.55;
+  text-shadow:0 2px 15px #000
+}
+.tagline em{color:#e98738;font-style:normal}
+nav{
+  position:sticky;top:0;z-index:10;background:rgba(5,5,5,.9);
+  backdrop-filter:blur(12px);border-bottom:1px solid rgba(233,230,223,.16);
+  padding:15px 7vw;display:flex;justify-content:space-between;align-items:center
+}
+.nav-brand{color:#eee;text-decoration:none;font-weight:800;letter-spacing:.08em}
+.nav-links{display:flex;gap:26px}
+.nav-links a{
+  color:#aaa;text-decoration:none;font-size:.78rem;
+  text-transform:uppercase;letter-spacing:.15em
+}
+.nav-links a:hover{color:#fff}
+main{max-width:1100px;margin:auto}
+section{padding:105px 7vw}
+.section-label{
+  color:#a8a29a;text-transform:uppercase;letter-spacing:.3em;
+  font-size:.68rem;margin-bottom:14px
+}
+h2{
+  font-size:clamp(2.2rem,5vw,4rem);line-height:1;
+  margin:0 0 32px;letter-spacing:-.05em
+}
+.about{
+  display:grid;grid-template-columns:1fr 1.5fr;gap:8vw;
+  border-bottom:1px solid rgba(233,230,223,.16)
+}
+.copy{color:#bdb9b2;font-size:1.06rem;line-height:1.85}
+.copy p{margin:0 0 25px}
+.pullquote{
+  margin-top:50px;padding-left:22px;border-left:2px solid #d87928;
+  color:#eee;font-size:1.45rem;line-height:1.4
+}
+.music{border-bottom:1px solid rgba(233,230,223,.16)}
+.music-card{
+  min-height:260px;border:1px solid rgba(233,230,223,.16);
+  background:
+    linear-gradient(135deg,rgba(5,5,5,.91),rgba(5,5,5,.72)),
+    url("delusionaltwist-album-art.jpg") center 42%/cover;
+  padding:38px;position:relative;overflow:hidden
+}
+.music-card:after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.45));
+  pointer-events:none
+}
+.music-inner{position:relative;z-index:1}
+.music-card p{color:#c2bdb5;max-width:600px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.button{
+  color:#eee;text-decoration:none;border:1px solid #5a5752;
+  padding:12px 18px;font-size:.78rem;text-transform:uppercase;
+  letter-spacing:.14em;background:rgba(0,0,0,.45);transition:.2s
+}
+.button:hover{background:#eee;color:#080808;border-color:#eee}
+.contact{
+  display:grid;grid-template-columns:1fr 1fr;gap:8vw
+}
+.contact-box{border-top:1px solid rgba(233,230,223,.16);padding-top:25px}
+.email{color:#eee;font-size:1.05rem;word-break:break-word}
+footer{
+  padding:50px 7vw 70px;color:#625f5a;
+  border-top:1px solid rgba(233,230,223,.16);
+  font-size:.75rem;letter-spacing:.08em;text-transform:uppercase
+}
+@media(max-width:720px){
+  .hero{min-height:88vh;padding:0 6vw 7vh;background-position:center}
+  nav{padding:14px 6vw}.nav-links{gap:14px}
+  .nav-links a{font-size:.65rem}
+  section{padding:75px 6vw}
+  .about,.contact{grid-template-columns:1fr;gap:35px}
+  .music-card{padding:27px}
+  h1{font-size:18vw}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">Official Artist Website</div>
+    <h1>DelusionalTwist</h1>
+    <p class="tagline">
+      <em>Raw. Unfiltered.</em><br>
+      Never written. Never felt again.<br>
+      Music and words arriving together, in the moment.
+    </p>
+  </div>
+</header>
+
+<nav>
+  <a class="nav-brand" href="https://www.facebook.com/profile.php?id=61593923467971">Facebook</a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#music">Music</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+<section id="about" class="about">
+  <div>
+    <div class="section-label">Raw. Unfiltered.</div>
+    <h2>Created<br>in the moment.</h2>
+  </div>
+  <div class="copy">
+    <p>
+      DelusionalTwist is a solo recording artist built around spontaneous
+      creation, live performance, and the absence of a predetermined song.
+      Rather than writing music or lyrics beforehand, every piece is created
+      in the moment and captured as it happens.
+    </p>
+    <p>
+      Everything is raw and unfiltered. The lyrics are never written in
+      advance; the words are spoken as they arrive with the music. From the
+      initial performance to the final mix and master, the entire recording
+      process is handled by the artist.
+    </p>
+    <p class="pullquote">
+      “There is no script. The music happens first — and the words come with it.”
+    </p>
+	<p>
+      Never written, Never felt again was born during a particularly difficult chapter in the artist's
+      journey through life. Many of the songs were created during periods of intoxication and
+      emotional turmoil, resulting in recordings that are deeply unfiltered and reflective of a person still
+      searching for his voice, his direction, and his place along the path. The album isn't presented as a
+	  polished portrait of having everything figured out. Instead, it documents the uncertainty, the
+	  struggle, the emotion, and the search itself.
+    </p>
+	<p class="pullquote">
+	"Now, on the sunny side of sober, DelusionalTwist enters a new chapter."
+	</p>
+	<p>
+      The intention behind the upcoming releases is not simply to make music, but to continue
+      revealing the person behind it—without a script, without predetermined lyrics, and without
+      forcing the music into something it was never meant to be. Each new recording is another
+      moment captured in real time, another piece of the journey, and another opportunity to let the
+	  world hear who DelusionalTwist truly is.
+    </p>
+	<p class="pullquote">
+	"Never written. Never rehearsed. Never filtered. Just felt."
+	</p>
+  </div>
+</section>
+
+<section id="music" class="music">
+  <div class="section-label">Listen</div>
+  <h2>Music</h2>
+  <div class="music-card">
+    <div class="music-inner">
+      <p>
+        Find DelusionalTwist on streaming and music platforms.
+      </p>
+      <div class="links">
+        <a class="button" href="https://open.spotify.com/artist/0k1IFmB6OLz2MlEkHVPikh">Spotify</a>
+        <a class="button" href="https://soundcloud.com/delusionaltwist">SoundCloud</a>
+        <a class="button" href="#">YouTube</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div>
+    <div class="section-label">Get in touch</div>
+    <h2>Contact</h2>
+  </div>
+  <div class="contact-box">
+    <p class="copy">For music, licensing, collaboration, or other inquiries:</p>
+    <!-- Replace the placeholder email with your real email. -->
+    <a class="email" href="mailto:YOUR-EMAIL@example.com">SkitXoLLC@gmail.com</a>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 DelusionalTwist — Official Artist Website</footer>
+</body>
+</html>
